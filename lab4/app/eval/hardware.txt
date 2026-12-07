@@ -1,0 +1,23 @@
+﻿Hardware facts for lab4 (collected 2026-12-05 19:09)
+
+== CPU ==  (source: Get-CimInstance Win32_Processor)
+Name                      : AMD Ryzen 9 5900HX with Radeon Graphics
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+MaxClockSpeed             : 3301 MHz (base clock as reported by WMI)
+
+== RAM ==  (source: Get-CimInstance Win32_PhysicalMemory)
+Slot P0 CHANNEL A / DIMM 0: Capacity 17179869184 B (16 GB), Speed 3200, ConfiguredClockSpeed 3200, Manufacturer Samsung, PartNumber M471A2G44AM0-CWE
+Slot P0 CHANNEL B / DIMM 0: Capacity 17179869184 B (16 GB), Speed 3200, ConfiguredClockSpeed 3200, Manufacturer Samsung, PartNumber M471A2G44AM0-CWE
+Total: 32 GB DDR4-3200 (MT/s), dual channel (one module per channel A/B)
+
+== GPU ==  (source: nvidia-smi --query-gpu=name,memory.total,clocks.max.memory,driver_version --format=csv)
+name, memory.total [MiB], clocks.max.memory [MHz], driver_version
+NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4096 MiB, 5501 MHz, 566.07
+
+(source: nvidia-smi -q)
+Memory bus width: NOT shown by nvidia-smi -q on this driver (no 'Bus Width' field).
+FB Memory Usage Total     : 4096 MiB
+Max Clocks / Memory       : 5501 MHz
+PCIe Generation Max       : 3 (Device Max 4, Host Max 3)
+PCIe Link Width Max       : 16x

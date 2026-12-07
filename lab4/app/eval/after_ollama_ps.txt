@@ -1,0 +1,9 @@
+﻿Captured 2026-12-05 19:26:26 right after bench (label after) finished
+
+### ollama ps
+NAME                             ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              
+qwen3:4b-instruct-2507-q4_K_M    0edcdef34593    3.5 GB    34%/66% CPU/GPU    4096       llamacpp    4 minutes from now    
+
+### nvidia-smi --query-gpu=memory.used,memory.total --format=csv
+memory.used [MiB], memory.total [MiB]
+2331 MiB, 4096 MiB
